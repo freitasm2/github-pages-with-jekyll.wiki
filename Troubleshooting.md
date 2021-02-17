@@ -1,0 +1,1 @@
+You're saying that if I have an issue on this project I can probably find here some explanations or workarounds before complaining with the development team?????
