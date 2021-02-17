@@ -1,0 +1,1 @@
+How nice it would be to have here an image from our awesome architecture
